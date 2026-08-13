@@ -17,7 +17,7 @@ function createBot() {
   bot = mineflayer.createBot({
     host: SERVER.host,
     port: SERVER.port,
-    username: 'RailwayBot',
+    username: 'AFK-BOT',
     version: SERVER.version,
     auth: 'offline'
   })
